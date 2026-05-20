@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --accent: #3b82f6; /* blue-500 as distinct accent color for completed actions */
+  }
+  
+  html, body {
+    @apply bg-zinc-50 text-zinc-900 min-h-screen w-full;
+  }
+}
